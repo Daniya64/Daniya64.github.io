@@ -105,7 +105,7 @@ CGPA: 9.0 | Expected Graduation: 2027
 - **Phone:** +91 8885669430
 - **Location:** Tadipatri, Andhra Pradesh, India
 - **GitHub:** [Daniya64](https://github.com/Daniya64)
-- **LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/daniyatabassum/)
 
 ---
 
