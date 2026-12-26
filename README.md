@@ -1,15 +1,7 @@
 # Daniya Tabassum | Data Analyst Portfolio
 
-<p align="center">
-  <a href="https://daniya64.github.io/">
-    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/Daniya64">
-    <img src="https://img.shields.io/badge/GitHub-Daniya64-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
 
-## 🌐 Live Website
+## 🌐 Portfolio:
 
 **[https://daniya64.github.io/](https://daniya64.github.io/)**
 
@@ -17,22 +9,11 @@ A personal portfolio website showcasing my technical skills, data analytics proj
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Daniya Tabassum**, a final-year Computer Science and Engineering student at KL University, graduating in 2027.
+Hi! I'm **Shakilghar Daniya Tabassum**, a final-year Computer Science and Engineering student at KL University, graduating in 2027.
 
 I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights through data cleaning, SQL, exploratory data analysis, statistical analysis, and interactive dashboards.
 
 I am actively looking for entry-level Data Analyst opportunities where I can apply my analytical and problem-solving skills.
-
-## ✨ Portfolio Highlights
-
-- Professional introduction and profile.
-- Technical skills and tools.
-- Featured data analytics and machine learning projects.
-- Internship and leadership experience.
-- Educational background and certifications.
-- Resume download.
-- Contact information and social links.
-- Responsive and interactive website design.
 
 ## 🛠️ Technical Skills
 
